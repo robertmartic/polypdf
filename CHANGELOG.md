@@ -1,5 +1,12 @@
 # PolyPDF changelog
 
+## 0.6.0
+
+- Edit rotated and skewed original text while preserving its position and transform.
+- Choose a replacement font when an embedded font cannot display the new text, including Croatian characters.
+- Open existing PolyPDF text blocks with their formatting and multiline contents intact.
+- Use the new PolyPDF application icon in Windows, shortcuts and the application window.
+
 ## 0.5.0
 
 - Rebuilt the Windows desktop application in Rust with a redesigned PDF workspace, dark and light themes, and ruby accents.

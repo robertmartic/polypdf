@@ -1,20 +1,20 @@
 # PolyPDF
 
-**[Download PolyPDF 0.5.0 for Windows](https://downloads.polystudio.tools/polypdf/0.5.0/PolyPDF-0.5.0-setup.exe)**
+**[Download PolyPDF 0.6.0 for Windows](https://downloads.polystudio.tools/polypdf/0.6.0/PolyPDF-0.6.0-setup.exe)**
 
 A PDF workspace for Windows 10 (version 2004 or newer) and Windows 11, x64. Native Rust with PDFium. English interface, light and dark themes, local document processing, no accounts or subscription.
 
 ## Run the finished app
 
-Current version: **0.5.0 (pre-1.0)**. [Download the Windows installer](https://downloads.polystudio.tools/polypdf/0.5.0/PolyPDF-0.5.0-setup.exe). Installed copies receive signed updates from PolyStudio.
+Current version: **0.6.0 (pre-1.0)**. [Download the Windows installer](https://downloads.polystudio.tools/polypdf/0.6.0/PolyPDF-0.6.0-setup.exe). Installed copies receive signed updates from PolyStudio.
 
-Run `PolyPDF-0.5.0-setup.exe` for a conventional installation with a folder choice, optional desktop/Start menu shortcuts, Windows installed-app registration, Open with integration and an uninstaller. No administrator privileges or separate .NET installation are required. Close PolyPDF before setup. See [installation instructions](docs/INSTALLATION.md).
+Run `PolyPDF-0.6.0-setup.exe` for a conventional installation with a folder choice, optional desktop/Start menu shortcuts, Windows installed-app registration, Open with integration and an uninstaller. No administrator privileges or separate .NET installation are required. Close PolyPDF before setup. See [installation instructions](docs/INSTALLATION.md).
 
-For portable use, extract `PolyPDF-0.5.0-win-x64.zip`, then open `PolyPDF/PolyPDF.exe`. Keep the complete folder together.
+For portable use, extract `PolyPDF-0.6.0-win-x64.zip`, then open `PolyPDF/PolyPDF.exe`. Keep the complete folder together.
 
 The current version appears in About.
 
-Version 0.5.0 introduces the redesigned Rust workspace. Use View > Two pages to see the next page beside the active document page. Use Annotate > Draw to choose an ink colour. Release notes are available in About.
+Version 0.6.0 improves original text editing and introduces the new PolyPDF icon. Original text keeps its position and rotation. Choose Use a replacement font if an embedded font cannot display the new characters. The replacement can change the text width and appearance. Existing PolyPDF text blocks open with their formatting and multiline contents. Release notes are available in About.
 
 The conventional installer replaces the earlier copy-only `Install.cmd` workflow. It preserves the registered installation folder and shortcut choices on reinstall, rejects downgrades, and never forces the default PDF association. To choose PolyPDF as the default, use Windows Settings > Apps > Default apps, or Open with > Choose another app.
 
